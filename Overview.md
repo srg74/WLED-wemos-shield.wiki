@@ -7,6 +7,9 @@
 
 ***
 
+![](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_orig.jpeg)
+![](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_clone.jpeg)
+
 Shield pinout:
 For Wemos D1 mini board:
 * GPIO0 - D3 - Default button
