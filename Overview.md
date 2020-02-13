@@ -7,8 +7,8 @@
 
 ***
 
-![](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_orig.jpeg)
-![](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_clone.jpeg)
+![Wemos D1 mini original](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_orig.jpg)
+![Wemos D1 mini clone](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_clone.jpg)
 
 Shield pinout:
 For Wemos D1 mini board:
@@ -20,6 +20,8 @@ For Wemos D1 mini board:
 * GPIO3 - RX - (CLK for APA102 strip)
 
 ***
+
+![ESP32 D1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/ESP32_d1.jpeg)
 
 For ESP32 D1 board (in testing):
 * GPIO17 - Default button
