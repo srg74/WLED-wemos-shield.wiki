@@ -3,5 +3,5 @@
 [![](https://img.shields.io/github/v/release/srg74/WLED-wemos-shield)](https://img.shields.io/github/v/release/srg74/WLED-wemos-shield)
 
 ***
-![PCB](https://github.com/srg74/WLED-wemos-shield/master/resources/Images/Assembly_9.jpg)
+![PCB](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_9.jpg)
 ***
