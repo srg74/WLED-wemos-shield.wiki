@@ -42,6 +42,8 @@
 
 ![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_6.jpg)
 
+***
+
 7. Load <a href=https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware>Firmware</a> according to your choice of development board. Turn power ON and ....
 
 ![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_7.jpg)
