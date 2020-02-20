@@ -53,3 +53,6 @@
 ***
 
 ### Variants:
+1. 5V LED strip or pixel with only DATA input.
+2. 5V LED strip with DATA and CLK inputs.
+3. 12V LED strip or pixel with only DATA input.
