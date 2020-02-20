@@ -47,12 +47,20 @@
 7. Load <a href=https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware>Firmware</a> according to your choice of development board. Turn power ON and ....
 
 ![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_7.jpg)
+
 - Hello, hello :)
+
 ![Step 8](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_8.jpg)
 
 ***
 
 ### Variants:
+
 1. 5V LED strip or pixel with only DATA input.
+* do not solder parts circled on picture for this variant and solder a jumper instead of header
+
+![Variant 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_1.jpg)
+
 2. 5V LED strip with DATA and CLK inputs.
+
 3. 12V LED strip or pixel with only DATA input.
