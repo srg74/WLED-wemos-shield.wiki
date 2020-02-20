@@ -48,3 +48,8 @@
 
 ![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_7.jpg)
 - Hello, hello :)
+![Step 8](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_8.jpg)
+
+***
+
+### Variants:
