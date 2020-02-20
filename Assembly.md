@@ -1,3 +1,48 @@
 ### PCB with parts
 ![Wemos shield set](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_set.jpg)
 
+***
+## Attention! Board contain multiple possible variants. Choose variant regarding LED type you using.
+
+1. Solder all passive low profile elements including level shifter first.
+
+![Step 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_1.jpg)
+
+***
+
+2. Solder all headers, power led and PTC fuse.
+
+![Step 2](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_2.jpg)
+
+***
+
+3. Solder electrolytic capacitors, transistor, Dallas sensor and buck power converter.
+
+![Step 3](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_3.jpg)
+
+***
+
+4. Before solder relay remove pin according to picture below:
+
+![Step 4](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_4.jpg)
+
+4a. Solder relay to PCB.
+
+![Step 4a](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_4a.jpg)
+
+***
+
+5. Add good amount of solder to traces shown in red. For more Amps to flow thru. Solder screw terminals.
+
+![Step 5](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_5.jpg)
+
+***
+
+6. Solder prolonged headers to OLED display and add caption tape to the back of OLED PCB.
+
+![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_6.jpg)
+
+7. Load <a href=https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware>Firmware</a> according to your choice of development board. Turn power ON and ....
+
+![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_7.jpg)
+- Hello, hello :)
