@@ -57,7 +57,7 @@
 ### Variants:
 
 1. 5V LED strip or pixel with only DATA input.
-* do not solder parts circled on picture for this variant and solder a jumper instead of header
+* do not solder parts circled on picture for this variant and solder a jumper to voltage selector instead of header
 
 ![Variant 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_1.jpg)
 
