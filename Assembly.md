@@ -70,3 +70,5 @@
 * Do not solder parts circled on picture for this variant.
 
 ![Variant 3](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_3.jpg)
+
+4. It's always an option. You can strip down board to bare minimum and use only necessary parts :) Enjoy!
