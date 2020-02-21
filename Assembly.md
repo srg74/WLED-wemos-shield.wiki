@@ -61,14 +61,20 @@
 
 ![Variant 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_1.jpg)
 
+***
+
 2. 5V LED strip with DATA and CLK inputs.
 * Do not solder parts circled on picture for this variant and solder a jumper to voltage selector instead of header. Resistor R2 is not on board, trace on cut pad must be removed. For button use header BT(D5) instead of header BT(D3).
 
 ![Variant 2](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_2.jpg)
 
+***
+
 3. 12V LED strip or pixel with only DATA input.
 * Do not solder parts circled on picture for this variant.
 
 ![Variant 3](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Variant_3.jpg)
+
+***
 
 4. It's always an option. You can strip down board to bare minimum and use only necessary parts :) Enjoy!
