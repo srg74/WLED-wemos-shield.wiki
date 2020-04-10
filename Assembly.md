@@ -38,7 +38,7 @@
 
 ***
 
-6. Solder prolonged headers to OLED display and add capton tape to the back of OLED PCB.
+6. Solder prolonged headers to OLED display and add kapton tape to the back of OLED PCB.
 
 ![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_6.jpg)
 
