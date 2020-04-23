@@ -20,6 +20,7 @@ For Wemos D1 mini board:
 * GPIO12 - D6 - Relay
 * GPIO13 - D7 - Dallas temperature sensor (optional - used to report over MQTT to HA temperature on board)
 * GPIO3 - RX - (CLK for APA102 strip)
+* A0 - Analog input for microphone or another analog device.
 
 ***
 
