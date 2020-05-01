@@ -1,3 +1,12 @@
 # Possible assembly variants
-## 1. Bare minimum
+## 1. Bare minimum 5V power supply and LED
 ### Parts need to be installed (follow schematic v1.0):
+- Headers H1,H2 (8 pin female)
+- Resistor: R3;
+- Capacitors: C1, C2, C6;
+- Diodes: D1, D2;
+- Mosfet; Q1;
+- Fuse holder with fuse: F1;
+- PTC fuse: F2;
+- Relay: K1;
+- Terminal connectors: X1, 2 (can be combined 2+4, 3+3 or 6 positions).
