@@ -2,7 +2,7 @@
 ![Wemos shield set](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_set.jpg)
 
 ***
-## Attention! Board contain multiple possible variants. Choose variant regarding LED type you using.
+## Attention! Board contain multiple possible variants. Choose variant regarding your needs and type of LED's you using.
 
 1. Solder all passive low profile elements including level shifter first.
 
