@@ -1,4 +1,5 @@
 1. [Overview](https://github.com/srg74/WLED-wemos-shield/wiki/Overview)
-2. [Assembly](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly)
-3. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
-3. [PCB-orders](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
+2. [Variants](https://github.com/srg74/WLED-wemos-shield/wiki/Variants)
+3. [Assembly](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly)
+4. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
+5. [PCB-orders](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
