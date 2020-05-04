@@ -1,2 +1,2 @@
 # Users custom enclosures
-[Enclosure by rboers](https://www.thingiverse.com/thing:4313485)
+[Enclosure](https://www.thingiverse.com/thing:4313485) - Custom enclosure by rboers
