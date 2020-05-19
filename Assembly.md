@@ -22,11 +22,7 @@
 
 ***
 
-4. Before solder relay remove pin according to picture below:
-
-![Step 4](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_4.jpg)
-
-4a. Solder relay to PCB.
+4. Solder relay to PCB.
 
 ![Step 4a](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Assembly_4a.jpg)
 
