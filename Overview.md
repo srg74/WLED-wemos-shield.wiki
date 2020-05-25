@@ -1,5 +1,6 @@
 ![Wemos shield set](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_set.jpg)
 
+0. [If somebody lost a trace](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf) - Bill of materials.
 1. Very easy to assemble due to use of thru hole parts. No need to deal with SMD parts.
 2. Relay is used to reduce energy consumption.
 3. Fused LED power output and Development board power input.
