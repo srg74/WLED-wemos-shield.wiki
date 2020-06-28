@@ -25,7 +25,7 @@
 
 - Now solder the buck power converter **PS1**
 
-- And now the capacitors **C6** and** C2**
+- And now the capacitors **C6** and **C2**
 
 ## 4. relay, terminal blocks
 
