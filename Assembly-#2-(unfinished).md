@@ -2,10 +2,14 @@
 - At first solder the level shifter (**LV1**)
 - Make sure you solder it the right way (you can orientate on the notch of the level shifter)
 
+<a href="https://ibb.co/Vp7kCSH"><img src="https://i.ibb.co/Vp7kCSH/IMG-20200627-114212.jpg" alt="IMG-20200627-114212" border="0"></a>
+
 - Now solder resistor **R1**, **R3** and **R4** and than **R2**, **R5**, **R6** and **R7**
 
 - And now the diodes **D1** and **D2**
 - Make sure you put it the right way (you can orientate on template on the pcb)
+
+<a href="https://ibb.co/6P90J8x"><img src="https://i.ibb.co/6P90J8x/IMG-20200628-135149.jpg" alt="IMG-20200628-135149" border="0"></a>
 
 - Solder the capacitor **C1**, **C4** and **C5**
 
@@ -15,20 +19,30 @@
 
 - Now solder the fuse holder (**F1**)
 
+<a href="https://ibb.co/fnXLLX1"><img src="https://i.ibb.co/fnXLLX1/IMG-20200628-161244.jpg" alt="IMG-20200628-161244" border="0"></a>
+
 - And now the two headers **H1** and **H2**
 
 - Optionally: Solder the power led
+
+<a href="https://ibb.co/cgc8Cxb"><img src="https://i.ibb.co/cgc8Cxb/IMG-20200628-164618.jpg" alt="IMG-20200628-164618" border="0"></a>
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
 - Solder the transistor **Q1** (put it like the template on the pcb)
 
-- Now solder the buck power converter **PS1**
+<a href="https://ibb.co/ykyhK4b"><img src="https://i.ibb.co/ykyhK4b/IMG-20200628-170005.jpg" alt="IMG-20200628-170005" border="0"></a>
 
+- Now solder the buck power converter **PS1**
+<a href="https://ibb.co/qyBmmWh"><img src="https://i.ibb.co/4mW44YC/IMG-20200628-171315-01-01.jpg" alt="IMG-20200628-171315-01-01" border="0" align="right" width=200></a>
 - And now the capacitors **C6** and **C2** (pay attention at + and -)
+
+<a href="https://ibb.co/23347zd"><img src="https://i.ibb.co/23347zd/IMG-20200628-172735.jpg" alt="IMG-20200628-172735" border="0"></a>
 
 ## 4. relay, terminal blocks
 
 - Solder relay to PCB (**K1**)
 
 - Finally solder the terminal blocks **X1** and **X2**
+
+<a href="https://ibb.co/Zh8bq91"><img src="https://i.ibb.co/Zh8bq91/IMG-20200628-173759.jpg" alt="IMG-20200628-173759" border="0"></a>
