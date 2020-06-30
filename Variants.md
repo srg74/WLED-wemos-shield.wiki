@@ -58,6 +58,7 @@ Tip: Instead of using header for voltage selector, solder bare wire jumper from 
 - Fuse holder with fuse: F1;
 - PTC fuse: F2;
 - Relay: K1;
+- DC DC Converter: PS1
 - Terminal connectors: X1, 2 (can be combined 2+4, 3+3 or 6 positions).
 
 ## 5. Full assembly
