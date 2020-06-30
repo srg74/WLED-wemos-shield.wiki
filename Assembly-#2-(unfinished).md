@@ -4,7 +4,7 @@
 
 <a href="https://ibb.co/Vp7kCSH"><img src="https://i.ibb.co/Vp7kCSH/IMG-20200627-114212.jpg" alt="IMG-20200627-114212" border="0"></a>
 
-- Now solder resistor **R1**, **R3** and **R4** and than **R2**, **R5**, **R6** and **R7**
+- Now solder resistor **R3**
 
 - And now the diodes **D1** and **D2**
 - Make sure you put it the right way (you can orientate on template on the pcb)
@@ -12,6 +12,11 @@
 <a href="https://ibb.co/6P90J8x"><img src="https://i.ibb.co/6P90J8x/IMG-20200628-135149.jpg" alt="IMG-20200628-135149" border="0"></a>
 
 - Solder the capacitor **C1**, **C4** and **C5**
+
+**Variants:**
+2. R7
+3. R5, R6, R7
+4. R2, R3
 
 ## 2. PTC fuse, headers and power led
 
