@@ -49,6 +49,11 @@
 
 - Solder relay to PCB (**K1**)
 
-- Finally solder the terminal blocks **X1** and **X2**
+- Finally solder the screw terminal blocks **X1** and **X2**
 
 <a href="https://ibb.co/Zh8bq91"><img src="https://i.ibb.co/Zh8bq91/IMG-20200628-173759.jpg" alt="IMG-20200628-173759" border="0"></a>
+
+## 5. add solder to traces
+Add good amount of solder to traces shown in red. For more Amps to flow through.
+
+<a href="https://ibb.co/7VqJBKh"><img src="https://i.ibb.co/7VqJBKh/Assembly-5.jpg" alt="Assembly-5" border="0"></a>
