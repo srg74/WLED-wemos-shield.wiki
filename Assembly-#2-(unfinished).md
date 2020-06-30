@@ -11,12 +11,12 @@
 
 <a href="https://ibb.co/6P90J8x"><img src="https://i.ibb.co/6P90J8x/IMG-20200628-135149.jpg" alt="IMG-20200628-135149" border="0"></a>
 
-- Solder the capacitor **C1**, **C4** and **C5**
+- Solder the capacitor **C1**
 
-**Variants:**
-2. R7
-3. R5, R6, R7
-4. R2, R3
+### **Variant:**<br>
+2. **R7**<br>
+3. **R5**, **R6** and **R7**<br>
+4. **R1**, **R2**, **C4** and **C5**
 
 ## 2. PTC fuse, headers and power led
 
@@ -37,12 +37,13 @@
 - Solder the transistor **Q1** (put it like the template on the pcb)
 
 <a href="https://ibb.co/ykyhK4b"><img src="https://i.ibb.co/ykyhK4b/IMG-20200628-170005.jpg" alt="IMG-20200628-170005" border="0"></a>
-
-- Now solder the buck power converter **PS1**
 <a href="https://ibb.co/qyBmmWh"><img src="https://i.ibb.co/4mW44YC/IMG-20200628-171315-01-01.jpg" alt="IMG-20200628-171315-01-01" border="0" align="right" width=200></a>
 - And now the capacitors **C6** and **C2** (pay attention at + and -)
 
 <a href="https://ibb.co/23347zd"><img src="https://i.ibb.co/23347zd/IMG-20200628-172735.jpg" alt="IMG-20200628-172735" border="0"></a>
+
+### **Variant:**<br>
+4. **PS1**
 
 ## 4. relay, terminal blocks
 
