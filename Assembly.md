@@ -73,4 +73,4 @@
 
 ***
 
-4. It's always an option. You can strip down board to bare minimum and use only necessary parts :) Enjoy!
+5. It's always an option. You can strip down board to bare minimum and use only necessary parts :) Enjoy!
