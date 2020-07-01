@@ -4,7 +4,9 @@
 
 1. Choose a [variant](https://github.com/srg74/WLED-wemos-shield/wiki/Variants) that is suitable for you
 
-2. [Order](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders) all the parts you need
+2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
+
+3. Order all parts you need
 
 3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) all components to the PCB
 
