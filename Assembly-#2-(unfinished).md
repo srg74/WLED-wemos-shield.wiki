@@ -1,3 +1,7 @@
+This instruction will guide you through the steps to be taken. Below some chapters you find some information about the variants. It always starts with `Variant:`. There you find the components that also needs to be solderd to the PCB for your variant.
+
+
+
 ## 1. level shifter and passive low profile elements
 - At first solder the level shifter (**LV1**)
 - Make sure you solder it the right way (you can orientate on the notch of the level shifter)
