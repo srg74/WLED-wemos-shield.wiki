@@ -1,0 +1,10 @@
+To buy your parts you need a electronic component distributor.
+In this guide we will use Digikey.
+
+At first you need the Digikey part number of all parts of your [variant](https://github.com/srg74/WLED-wemos-shield/wiki/Variants).
+You can find it by looking into the [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf).
+
+Now go to https://www.digikey.com/ and search for this part number and add it to your cart.
+
+Don't forget to buy a fuse to put into the fuse holder.
+You can find suitable fuses [here](https://www.digikey.com/products/en/circuit-protection/fuses/139?FV=-5|15265).
