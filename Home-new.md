@@ -6,7 +6,7 @@
 
 2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
 
-3. Order all parts you need
+3. Order all [parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components) you need
 
 3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) all components to the PCB
 
