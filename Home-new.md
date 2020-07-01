@@ -11,3 +11,5 @@
 3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly-%232-(unfinished)) all components to the PCB
 
 4. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check-(unfinished)) if everything is working fine
+
+If you need helf with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
