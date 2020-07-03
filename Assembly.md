@@ -30,11 +30,14 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/fnXLLX1"><img src="https://i.ibb.co/fnXLLX1/IMG-20200628-161244.jpg" alt="IMG-20200628-161244" border="0"></a>
 
-- And now the two headers **H1** and **H2**
+- And now the two headers **H1** and **H2** 
 
 - Optionally: Solder the power led
 
 <a href="https://ibb.co/cgc8Cxb"><img src="https://i.ibb.co/cgc8Cxb/IMG-20200628-164618.jpg" alt="IMG-20200628-164618" border="0"></a>
+
+### **Variant:**<br>
+4. **3 pin male**
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
