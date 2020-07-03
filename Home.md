@@ -12,6 +12,10 @@
 
 4. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check) if everything is working fine
 
+6. Flash [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware) for D1 mini
+
+6. _Optionally:_ Put your stuff in a [enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
+
 If you need helf with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
 
 
