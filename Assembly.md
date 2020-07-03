@@ -1,4 +1,4 @@
-This instruction will guide you through the steps to be taken. Below some chapters you find some information about the variants. It always starts with `Variant:`. There you find the components that also needs to be solderd to the PCB for your variant.
+This instruction will guide you through the steps to be taken. Below some chapters you find some information about the variants. It always starts with `Variant:`. There you find the components that also needs to be solderd to the PCB for your variant. And if you are not sure about the name of a part, just look into the [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf).
 
 
 
