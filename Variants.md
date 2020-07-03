@@ -50,7 +50,7 @@ Tip: Instead of using header for voltage selector, solder bare wire jumper from 
 
 ### Parts need to be installed (follow schematic v1.0):
 
-- Headers: H1, H2 (8 pin female),  BT(D3) (2 pin male) for power button;
+- Headers: H1, H2 (8 pin female);
 - Resistors: R1, R3;
 - Capacitors: C1, C2, C4, C5, C6;
 - Diodes: D1, D2;
