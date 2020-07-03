@@ -20,7 +20,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 ### **Variant:**<br>
 2. **R7**<br>
 3. **R5**, **R6** and **R7**<br>
-4. **R1**, **R2**, **C4** and **C5**
+4. **R1**, **C4** and **C5**
 
 ## 2. PTC fuse, headers and power led
 
