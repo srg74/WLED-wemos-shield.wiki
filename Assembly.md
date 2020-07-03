@@ -64,3 +64,10 @@ This instruction will guide you through the steps to be taken. Below some chapte
 Add good amount of solder to traces shown in red. For more Amps to flow through.
 
 <a href="https://ibb.co/7VqJBKh"><img src="https://i.ibb.co/7VqJBKh/Assembly-5.jpg" alt="Assembly-5" border="0"></a>
+
+# Fuse and power selector
+
+Now put a fuse into the fuse holder.
+Before you put the jumper on the power selector, do the next step of the wiki first.
+
+**NEXT STEP:** [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check)
