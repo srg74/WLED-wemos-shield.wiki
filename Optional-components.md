@@ -1,4 +1,4 @@
-# Possible assembly options
+# Optional components
 ## Temperature sensor
 ## BME280 sensor (temperature, humidity and pressure)
 ## OLED display
