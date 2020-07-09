@@ -16,7 +16,7 @@
 
 6. _Optionally:_ Put your stuff in a [enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
 
-If you need helf with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
+If you need help with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
 
 
 
@@ -51,7 +51,7 @@ For Wemos D1 mini board:
 
 ![ESP32 D1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/ESP32_d1.jpeg)
 
-For ESP32 D1 board (in testing):
+For ESP32 D1 board:
 * GPIO17 - Default button
 * GPIO16 - Default LED out
 * GPIO19 - Relay
