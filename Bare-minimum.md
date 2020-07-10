@@ -1,6 +1,6 @@
 # Bare minimum
 
-This parts needs to be installed to have the bare minimum functionality. For use a 5V power supply and 5V LEDs.
+This parts needs to be installed to have the bare minimum functionality. For use a 5V power supply and 5V LEDs.<br>**See:** [What can I do with bare minimum?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#what-can-i-do-with-bare-minimum)
 
 ### Parts that need to be installed:
 
