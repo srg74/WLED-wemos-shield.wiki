@@ -2,7 +2,7 @@
 
 ## ➡️ How to start?
 
-1. Choose a [variant](https://github.com/srg74/WLED-wemos-shield/wiki/Variants) that is suitable for you
+1. Choose [options](https://github.com/srg74/WLED-wemos-shield/wiki/Options) that are suitable for you
 
 2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
 
