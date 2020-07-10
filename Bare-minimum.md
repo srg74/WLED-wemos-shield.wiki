@@ -1,6 +1,6 @@
 # Bare minimum
 
-This partes needs to be installed to have the bare minimum functionality. With this you can use a 5V power supply and 5V LEDs.
+This parts needs to be installed to have the bare minimum functionality. For use a 5V power supply and 5V LEDs.
 
 ### Parts that need to be installed:
 
@@ -8,8 +8,8 @@ This partes needs to be installed to have the bare minimum functionality. With t
 - Resistor: R3;
 - Capacitors: C1, C2, C6;
 - Diodes: D1, D2;
-- Mosfet; Q1;
+- Mosfet transistor: Q1;
 - Fuse holder with fuse: F1;
 - PTC fuse: F2;
 - Relay: K1;
-- Terminal connectors: X1, 2 (can be combined 2+4, 3+3 or 6 positions).
+- Terminal connectors: X1, X2 (can be combined 2+4, 3+3 or 6 positions).
