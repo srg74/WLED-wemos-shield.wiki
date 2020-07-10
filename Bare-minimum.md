@@ -13,3 +13,5 @@ This parts needs to be installed to have the bare minimum functionality. For use
 - PTC fuse: F2;
 - Relay: K1;
 - Terminal connectors: X1, X2 (can be combined 2+4, 3+3 or 6 positions).
+
+## To add more functionality jump to [options here](https://github.com/srg74/WLED-wemos-shield/wiki/Options)
