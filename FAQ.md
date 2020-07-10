@@ -5,7 +5,7 @@ As of right now I don't assemble and sell shield. All my intend was to help WLED
 
 ## What fuse should I pick?
 To find out what fuse is suitable for you, you need to find out the maximum power consumption of your LED strip.
-For reference you can use [_this chart_](https://quinled.info/2020/03/12/digital-led-power-usage/) or you can find this out by setting the color to white and measure with a multimeter.
+For reference you can use [_this chart_](https://quinled.info/2020/03/12/digital-led-power-usage/) or you can find out by setting the color to white and measure with a multimeter.
 
 ⚠️ **CAUTION:** Never connect parallel when measuring the current flow. Always in series.
 
