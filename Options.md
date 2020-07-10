@@ -22,12 +22,12 @@ You can extend functionality of your shield with the following options:
 - Header: D5 (2 pin male)
 - Resistor: R1
 
-## 5. Manual power selector with jumper
+## 5. Manual power selector with jumper. You can manually switch between 5V or 12V power supply and LEDs.
 - Header: 3 pin male
 - Capacitors: C4, C5
 - DC DC Converter: PS1 VXO78-500
 
-## 6. Automatic power selector
+## 6. Automatic power selector. You can automatically switch 5V or 12V power supply and LEDs.
 - No header. Short 12V position with permanent wire jumper.
 - Capacitors: C4, C5
 - DC DC Converter: PS1 MEZD74800A-B
