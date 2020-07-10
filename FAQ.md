@@ -22,7 +22,7 @@ If you are not sure about something feel free to [ask](https://github.com/srg74/
 
 ## What can I do with bare minimum?
 With the bare minimuim shield you can only connect a 5V power supply and 5V LED strip.
-This is what features you don't have:
+Missed features are:
 
 ❌ Power selector<br>
 ❌ Sensors<br>
