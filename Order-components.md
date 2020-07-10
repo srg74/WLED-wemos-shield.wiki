@@ -8,3 +8,5 @@ Now go to https://www.digikey.com/ and search for this part number and add it to
 
 Don't forget to buy a fuse to put into the fuse holder.
 You can find suitable fuses [here](https://www.digikey.com/products/en/circuit-protection/fuses/139?FV=-5|15265).
+
+**Hint:** [What fuse should I pick?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#what-fuse-should-i-pick)
