@@ -1,7 +1,14 @@
-1. [Choose Variant](https://github.com/srg74/WLED-wemos-shield/wiki/Variants)
+**GUIDE:**
+
+1. [Choose options](https://github.com/srg74/WLED-wemos-shield/wiki/Options)
 2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
-3. [Order Parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components)
+3. [Order parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components)
 4. [Assembly](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly)
 5. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check)
 6. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
 7. [Enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
+
+**USEFUL:**
+
+- [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf)
+- [Bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum)
