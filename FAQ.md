@@ -19,3 +19,13 @@ Now you should see the amps on your multimeter. Take smallest possible fuse, but
 For example when your multimeter says 1.6A the next smallest fuse i can find on Digikey is 2A. And so you go on.
 
 If you are not sure about something feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
+
+## What can I do with bare minimum?
+With the bare minimuim shield you can only connect a 5V power supply and 5V LED strip.
+This is what features you don't have:
+
+❌ Power selector<br>
+❌ Sensors<br>
+❌ OLED display<br>
+❌ Buttons<br>
+❌ Analog input for sound reactive fork<br>
