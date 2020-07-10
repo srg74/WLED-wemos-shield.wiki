@@ -9,4 +9,5 @@
 
 **USEFUL:**
 - [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf)
+- [FAQ](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ)
 - [Bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum)
