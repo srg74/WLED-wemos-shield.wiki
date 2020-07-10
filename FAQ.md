@@ -4,7 +4,8 @@
 As of right now I don't assemble and sell shield. All my intend was to help WLED community with affordable DIY solution. Especially for the beginners. You can order PCB and parts very cheap. Talk to your friends DIYers and assemble few PCBs for yourself and friends - have fun. People doing classes for the assembly and fun. Old people who never hold soldering iron in their hands. Participate https://wled.discourse.group/ and you find people from all around the world who already doing shield or think about it. If nothing above is good for you. You can buy similar board from Quinled.
 
 ## What fuse should I pick?
-To find out what fuse is suitable for you, you need to find out the maximum power consumption  of your LED strip. Usually you can find this out by setting the color to white and measure with a multimeter.
+To find out what fuse is suitable for you, you need to find out the maximum power consumption of your LED strip.
+For reference you can use [chart](https://quinled.info/2020/03/12/digital-led-power-usage/) or you can find this out by setting the color to white and measure with a multimeter.
 
 ⚠️ **CAUTION:** Never connect parallel when measuring the current flow. Always in series.
 
