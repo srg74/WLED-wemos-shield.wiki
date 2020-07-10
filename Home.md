@@ -2,7 +2,8 @@
 
 ## ➡️ How to start?
 
-1. Choose [options](https://github.com/srg74/WLED-wemos-shield/wiki/Options) that are suitable for you
+1. Choose [options](https://github.com/srg74/WLED-wemos-shield/wiki/Options) that are suitable for you<br>
+_you can also go on without choosing an option but then you only have [bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum) functionality_
 
 2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
 
