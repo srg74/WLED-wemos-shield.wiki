@@ -17,10 +17,13 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 - Solder the capacitor **C1**
 
-### **Variant:**<br>
-2. **R7**<br>
-3. **R5**, **R6** and **R7**<br>
-4. **C4** and **C5**
+### **Options:**
+1. **C4** and **C5**
+2. **C4** and **C5**
+3. **R7**
+4. **R5, R6**
+5. **R5, R6**
+6. **R2** or **R1** | **See:** [6. Buttons](https://github.com/srg74/WLED-wemos-shield/wiki/Options#6-buttons)
 
 ## 2. PTC fuse, headers and power led
 
@@ -36,8 +39,15 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/cgc8Cxb"><img src="https://i.ibb.co/cgc8Cxb/IMG-20200628-164618.jpg" alt="IMG-20200628-164618" border="0"></a>
 
-### **Variant:**<br>
-4. **3 pin male**
+### **Options:**<br>
+0. -> Bare minimum: **Short 5V position**
+1. **3 pin male**
+2. **Short 12V position**
+3.
+4. **4 pin female**
+5. **4 pin female**
+6. **2 pin male**
+7. **Header analog**
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
@@ -49,8 +59,12 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/23347zd"><img src="https://i.ibb.co/23347zd/IMG-20200628-172735.jpg" alt="IMG-20200628-172735" border="0"></a>
 
-### **Variant:**<br>
-4. **PS1**
+### **Options:**<br>
+1. **PS1** (VXO78-500)
+2. **PS1** (MEZD74800A-B)
+3. **DS18B20 (or DS18B20+)**
+4. **I2C sensor**
+5. **OLED display**
 
 ## 4. relay, terminal blocks
 
