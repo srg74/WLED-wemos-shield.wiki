@@ -39,12 +39,13 @@ If you need help with something or have questions feel free to [ask](https://git
 
 Shield pinout:
 For Wemos D1 mini board:
-* GPIO0 - D3 - Default button
+* GPIO0 - D3 - Default button (or CLK for APA102)
 * GPIO2 - D4 - Default LED out (DI for APA102 strip)
-* GPIO5 - D5 - Optional button (If APA102 is connected)
+* GPIO14 - D5 - Optional button
 * GPIO12 - D6 - Relay
-* GPIO13 - D7 - Dallas temperature sensor (optional - used to report over MQTT to HA temperature on board)
-* GPIO3 - RX - (CLK for APA102 strip)
+* GPIO13 - D7 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
+* GPIO5 - D1 - I2C SCL
+* GPIO4 - D2 - I2C SDA
 * A0 - Analog input for microphone or another analog device.
 
 ***
@@ -52,6 +53,10 @@ For Wemos D1 mini board:
 ![ESP32 D1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/ESP32_d1.jpeg)
 
 For ESP32 D1 board:
-* GPIO17 - Default button
-* GPIO16 - Default LED out
+* GPIO17 - Default button (or CLK for APA102)
+* GPIO16 - Default LED out (DI for APA102 strip)
+* GPIO18 - Optional button
 * GPIO19 - Relay
+* GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
+* GPIO22 - I2C SCL
+* GPIO21 - I2C SDA
