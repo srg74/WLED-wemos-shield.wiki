@@ -1,0 +1,21 @@
+# Frequently asked questions
+
+## Do you sell finished WLED-wemos-shield?
+As of right now I don't assemble and sell shield. All my intend was to help WLED community with affordable DIY solution. Especially for the beginners. You can order PCB and parts very cheap. Talk to your friends DIYers and assemble few PCBs for yourself and friends - have fun. People doing classes for the assembly and fun. Old people who never hold soldering iron in their hands. Participate https://wled.discourse.group/ and you find people from all around the world who already doing shield or think about it. If nothing above is good for you. You can buy similar board from Quinled.
+
+## What fuse should I pick?
+To find out what fuse is suitable for you, you need to find out the maximum power consumption  of your LED strip. Usually you can find this out by setting the color to white and measure with a multimeter.
+
+⚠️ **CAUTION:** Never connect parallel when measuring the current flow. Always in series.
+
+Do it like this:
+
+![how to measure current](https://www.electronicshub.org/wp-content/uploads/2015/09/Current-Measurement-using-Multimeter.jpg)
+
+**Or better:** Look into the manual of your multimeter.
+
+Now you should see the amps on your multimeter. Take smallest possible fuse, but higher than the number on your multimeter.
+
+For example when your multimeter says 1.6A the next smallest fuse i can find on Digikey is 2A. And so you go on.
+
+If you are not sure about something feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
