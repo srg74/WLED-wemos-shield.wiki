@@ -61,3 +61,4 @@ For ESP32 D1 board:
 * GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
 * GPIO22 - I2C SCL
 * GPIO21 - I2C SDA
+* GPIO36 - Analog input for microphone or another analog device.
