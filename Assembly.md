@@ -60,8 +60,8 @@ This instruction will guide you through the steps to be taken. Below some chapte
 <a href="https://ibb.co/23347zd"><img src="https://i.ibb.co/23347zd/IMG-20200628-172735.jpg" alt="IMG-20200628-172735" border="0"></a>
 
 ### **Options:**<br>
-1. **PS1** (VXO78-500)
-2. **PS1** (MEZD74800A-B)
+1. **PS1** (jumper select)
+2. **PS1** (auto select)
 3. **DS18B20 (or DS18B20+)**
 4. **I2C sensor**
 5. **OLED display**
