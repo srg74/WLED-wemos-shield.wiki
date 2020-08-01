@@ -9,6 +9,7 @@ This parts needs to be installed to have the bare minimum functionality. For use
 - Capacitors: C1, C2, C6;
 - Diodes: D1, D2;
 - Mosfet transistor: Q1;
+- Level shifter: LV1
 - Fuse holder with fuse: F1;
 - PTC fuse: F2;
 - Relay: K1;
