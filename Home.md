@@ -13,7 +13,7 @@ _You can also go on without choosing an option but then you only have [bare mini
 
 4. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check) if everything is working fine
 
-6. Flash [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware) for D1 mini or ESP32 mini
+6. Flash [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware) for D1 mini or ESP32 mini. Or compile from <a href=https://github.com/srg74/WLED/tree/WLED_wemos_shield>source in PlatformIO</a>
 
 6. _Optionally:_ Put your stuff in a [enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
 
