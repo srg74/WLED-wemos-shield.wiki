@@ -15,7 +15,7 @@ Do it like this:
 
 **Or better:** Look into the manual of your multimeter.
 
-Now you should see the amps on your multimeter. Take smallest possible fuse, but higher than the number on your multimeter.
+Now you should see the amps on your multimeter. Make sure that the color is set to white and brightness is set to maximum. Take smallest possible fuse, but higher than the number on your multimeter.
 
 For example when your multimeter says 1.6A the next smallest fuse i can find on Digikey is 2A. And so you go on.
 
