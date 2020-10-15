@@ -62,3 +62,17 @@ For ESP32 D1 board:
 * GPIO22 - I2C SCL
 * GPIO21 - I2C SDA
 * GPIO36 - Analog input for microphone or another analog device.
+
+***
+
+![LILYGO TTGO T7 V1.3 MINI 32 ESP32](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Lilygo_TTGO_v1.3.jpeg)
+
+For ESP32 D1 board:
+* GPIO16 - Default button (or CLK for APA102)
+* GPIO17 - Default LED out (DI for APA102 strip)
+* GPIO18 - Optional button
+* GPIO19 - Relay
+* GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
+* GPIO22 - I2C SCL
+* GPIO21 - I2C SDA
+* GPIO36 - Analog input for microphone or another analog device.
