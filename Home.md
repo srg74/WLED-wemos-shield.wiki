@@ -67,7 +67,7 @@ For ESP32 D1 board:
 
 ![LILYGO TTGO T7 V1.3 MINI 32 ESP32](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Lilygo_TTGO_v1.3.jpeg)
 
-For TTGO T7 V1.3 MINI 32 ESP32 board:
+For <a href=https://github.com/LilyGO/ESP32-MINI-32-V1.3>TTGO T7 V1.3 MINI 32 ESP32</a> board:
 * GPIO16 - Default button (or CLK for APA102)
 * GPIO17 - Default LED out (DI for APA102 strip)
 * GPIO18 - Optional button
