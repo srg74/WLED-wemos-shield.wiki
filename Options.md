@@ -27,11 +27,11 @@ You can extend functionality of your shield with the following options:
 
 ## 6. Buttons
 ### Default button
-- Header: BT(D3) (2 pin male)
+- Momentary switch: SW1
 - Resistor: R2
-### Extra button
-- Header: D5 (2 pin male)
-- Resistor: R1
 
 ## 7. Analog input [for sound reactive fork](https://github.com/atuline/WLED)
 - Header analog
+
+## 8. IR receiver.
+- IR receiver: IR
