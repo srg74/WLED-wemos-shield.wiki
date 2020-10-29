@@ -42,7 +42,7 @@ Shield pinout:
 For Wemos D1 mini board:
 * GPIO0 - D3 - Default button (or CLK for APA102)
 * GPIO2 - D4 - Default LED out (DI for APA102 strip)
-* GPIO14 - D5 - Optional button
+* GPIO14 - D5 - IR receiver or optional button
 * GPIO12 - D6 - Relay
 * GPIO13 - D7 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
 * GPIO5 - D1 - I2C SCL
@@ -56,7 +56,7 @@ For Wemos D1 mini board:
 For ESP32 D1 board:
 * GPIO17 - Default button (or CLK for APA102)
 * GPIO16 - Default LED out (DI for APA102 strip)
-* GPIO18 - Optional button
+* GPIO18 - IR receiver or optional button
 * GPIO19 - Relay
 * GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
 * GPIO22 - I2C SCL
@@ -70,7 +70,7 @@ For ESP32 D1 board:
 For <a href=https://github.com/LilyGO/ESP32-MINI-32-V1.3>TTGO T7 V1.3 MINI 32 ESP32</a> board:
 * GPIO16 - Default button (or CLK for APA102)
 * GPIO17 - Default LED out (DI for APA102 strip)
-* GPIO18 - Optional button
+* GPIO18 - IR receiver or optional button
 * GPIO19 - Relay
 * GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
 * GPIO22 - I2C SCL
