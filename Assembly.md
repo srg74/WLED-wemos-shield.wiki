@@ -42,7 +42,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/XbmPWPt"><img src="https://i.ibb.co/XbmPWPt/IMG-20201211-205841.jpg" alt="IMG-20201211-205841" border="0"></a>
 
-- Optionally: Solder the power led
+- Optionally: Solder the power led and R4
 
 ### **Options:**<br>
 0. -> Bare minimum: **Short 5V position**
