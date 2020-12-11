@@ -29,3 +29,7 @@ You can extend functionality of your shield with the following options:
 
 ## 7. IR receiver.
 - IR receiver: IR
+
+## 8. Power led
+- LED:
+- Resistor: R4
