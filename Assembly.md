@@ -23,6 +23,9 @@ This instruction will guide you through the steps to be taken. Below some chapte
 3. **R5, R6**
 4. **R5, R6**
 5. **R2**
+6.
+7.
+8. **R4**
 
 ## 2. PTC fuse, headers and power led
 
@@ -42,15 +45,17 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/XbmPWPt"><img src="https://i.ibb.co/XbmPWPt/IMG-20201211-205841.jpg" alt="IMG-20201211-205841" border="0"></a>
 
-- Optionally: Solder the power led and R4
-
 ### **Options:**<br>
 0. -> Bare minimum: **Short 5V position**
 1. **3 pin male**
+2.
 3. **4 pin female**
 4. **4 pin female**
 5. **2 pin male**
 6. **Header analog**
+7.
+8.
+8. **Power led**
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
