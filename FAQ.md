@@ -32,4 +32,4 @@ Missed features are:
 ❌ Analog input for sound reactive fork<br>
 
 ## Do I need R2?
-Usually you can skip it. R1 you don’t need too unless your board need pull-up resistor. Some boards don’t want to work without it. Just instead of resistor put wire jumper. But for for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.
+Usually you can skip it. R1 you don’t need too unless your board need pull-up resistor. Just instead of resistor put wire jumper. But some boards don’t want to work without it. For for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.
