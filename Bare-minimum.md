@@ -5,7 +5,7 @@ This parts needs to be installed to have the bare minimum functionality. For use
 ### Parts that need to be installed:
 
 - Headers: H1, H2 (8 pin female);
-- Resistor: R3;
+- Resistor: R2, R3; (see [Do I need R2?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r2))
 - Capacitors: C1, C2, C6;
 - Diodes: D1, D2;
 - Mosfet transistor: Q1;
