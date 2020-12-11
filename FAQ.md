@@ -32,6 +32,6 @@ Missed features are:
 ❌ Analog input for sound reactive fork<br>
 
 ## Do I need R2?
-Usually you can skip it. R1 you don’t need too unless your board need pull-up resistor. Just instead of resistor put wire jumper. But some boards don’t want to work without it. For for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
+If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) you have to assamble R2 only if you have trouble to operate that button and have strange behavior. Usually you can skip it. R1 you don’t need too unless your board need pull-up resistor. Just instead of resistor put wire jumper. But some boards don’t want to work without it. For for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
 **Wire jumper:**<br>
 <a href="https://ibb.co/d7fdzhP"><img src="https://i.ibb.co/d7fdzhP/IMG-20201211-201626.jpg" alt="IMG-20201211-201626" border="0"></a>
