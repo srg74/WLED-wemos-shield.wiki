@@ -19,11 +19,10 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 ### **Options:**
 1. **C4** and **C5**
-2. **C4** and **C5**
-3. **R7**
+2. **R7**
+3. **R5, R6**
 4. **R5, R6**
-5. **R5, R6**
-6. **R2** or **R1** | **See:** [6. Buttons](https://github.com/srg74/WLED-wemos-shield/wiki/Options#6-buttons)
+5. **R2**
 
 ## 2. PTC fuse, headers and power led
 
@@ -33,7 +32,10 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/fnXLLX1"><img src="https://i.ibb.co/fnXLLX1/IMG-20200628-161244.jpg" alt="IMG-20200628-161244" border="0"></a>
 
+**Wemos D1 mini:**
 - And now the two headers **H1** and **H2** 
+**ESP32 mini:**
+- And now the two headers **H1, H2, H3** and **H4** 
 
 - Optionally: Solder the power led
 
@@ -42,12 +44,11 @@ This instruction will guide you through the steps to be taken. Below some chapte
 ### **Options:**<br>
 0. -> Bare minimum: **Short 5V position**
 1. **3 pin male**
-2. **Short 12V position**
-3.
+2.
+3. **4 pin female**
 4. **4 pin female**
-5. **4 pin female**
-6. **2 pin male**
-7. **Header analog**
+5. **2 pin male**
+6. **Header analog**
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
