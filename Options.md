@@ -26,6 +26,7 @@ You can extend functionality of your shield with the following options:
 
 ## 6. Analog input [for sound reactive fork](https://github.com/atuline/WLED)
 - Header: SOUND
+- [add-on board](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Add-ons)
 
 ## 7. IR receiver.
 - IR receiver: IR
