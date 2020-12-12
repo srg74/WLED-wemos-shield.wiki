@@ -9,7 +9,7 @@ You can extend functionality of your shield with the following options:
 
 ## 2. Temperature sensor
 - Resistor: R7
-- One wire temperature sensor: DS18B20 (or DS18B20+)
+- One wire temperature sensor: U1
 
 ## 3. I2C sensor (example: BME280 for temperature, humidity and pressure)
 - Header: I2C (4 pin female)
