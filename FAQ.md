@@ -22,14 +22,14 @@ For example when your multimeter says 1.6A the next smallest fuse i can find on 
 If you are not sure about something feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
 
 ## What can I do with bare minimum?
-With the bare minimuim shield you can only connect a 5V power supply and 5V LED strip.
+With the bare minimum shield you can only connect to a 5V power supply and 5V LED strip.
 Missed features are:
 
-❌ Power selector<br>
-❌ Sensors<br>
+❌ 5V or 12V power selector. With selector you can use 12V LED strips.<br>
+❌ I2C Sensors<br>
 ❌ OLED display<br>
 ❌ Buttons<br>
-❌ Analog input for sound reactive fork<br>
+❌ Additional input for sound reactive fork, or add-on boards<br>
 
 ## Do I need R2?
 If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) you have to assamble R2 only if you have trouble to operate that button and have strange behavior. Usually you can skip it. Just instead of resistor put wire jumper. But some boards don’t want to work without it. For for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
