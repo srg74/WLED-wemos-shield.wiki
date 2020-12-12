@@ -54,8 +54,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 5. **2 pin male**
 6. **Header analog**
 7.
-8.
-8. **Power led**
+8. **Power indicator LED**
 
 ## 3. transistor, electrolytic capacitors, buck power converter and sensor
 
