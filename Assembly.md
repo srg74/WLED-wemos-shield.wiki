@@ -68,7 +68,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 ### **Options:**<br>
 1. **PS1** (jumper select)
-2. **DS18B20 (or DS18B20+)**
+2. **U1**
 3. **I2C sensor**
 4. **OLED display**
 5. **SW1**
