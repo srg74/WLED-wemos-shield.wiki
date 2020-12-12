@@ -31,13 +31,13 @@ Missed features are:
 ❌ Buttons<br>
 ❌ Additional input for sound reactive fork, or add-on boards<br>
 
+## Do I need R1?
+If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) and you have a problem with operating button. Solder jumper JP3 and add resistor R1. JP3 are the two pads with small gap.
+
 ## Do I need R2?
-If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) you have to assamble R2 only if you have trouble to operate that button and have strange behavior. Usually you can skip it. Just instead of resistor put wire jumper. But some boards don’t want to work without it. For for some LED strips the resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
+Usually you can skip it. Just instead of resistor put wire jumper. But some LED strips behave strange without it. Resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
 **Wire jumper:**<br>
 <a href="https://ibb.co/d7fdzhP"><img src="https://i.ibb.co/d7fdzhP/IMG-20201211-201626.jpg" alt="IMG-20201211-201626" border="0"></a>
 
-## Do I need R1?
-R1 you don’t need too unless your board need pull-up resistor. Just do nothing here. It's only needed if you have a problem with operating button. If your button is not working reliably solder jumper JP3 and add resistor R1. JP3 are the two pads with small gap.
-
 ## What is the maximum load i can connect to this?
-The maximum load you can connect is **10A**. But if change the relay K1 to [this](https://www.aliexpress.com/item/32842347863.html?spm=a2g0o.detail.1000023.15.21953b72Bjcqy7) relay you can even connect up to 20A.
+The maximum load you can connect is **10A**. But if change the relay K1 to [this](https://www.aliexpress.com/item/32842347863.html?spm=a2g0o.detail.1000023.15.21953b72Bjcqy7) relay you can even connect up to 20A. With greater loads traces leading to and from relay contacts have to be soldered with access of solder to make them ticker due to higher current.
