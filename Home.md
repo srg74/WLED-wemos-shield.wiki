@@ -23,6 +23,8 @@ If you need help with something or have questions feel free to [ask](https://git
 
 ## 🚀 Overview
 
+<a href="https://ibb.co/RBZ1NLL"><img src="https://i.ibb.co/LJbMr44/IMG-20201211-221958.jpg" alt="IMG-20201211-221958" border="0"></a>
+
 ![Wemos shield set](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_set.jpg)
 
 0. [If somebody lost a trace](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf) - Bill of materials.
