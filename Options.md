@@ -24,7 +24,7 @@ You can extend functionality of your shield with the following options:
 - Momentary switch: SW1
 - Resistor: R1 (see [Do I need R1?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r1))
 
-## 6. Analog input [for sound reactive fork](https://github.com/atuline/WLED)
+## 6. Add-on modules connector [for sound reactive fork](https://github.com/atuline/WLED) or additional functions
 - Header: SOUND
 - [add-on board](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Add-ons)
 
