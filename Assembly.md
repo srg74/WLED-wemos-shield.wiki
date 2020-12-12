@@ -90,6 +90,7 @@ Add good amount of solder to traces shown in red. For more Amps to flow through.
 # Fuse and power selector
 
 Now put a fuse into the fuse holder.
+If you have a [add-on board](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Add-ons), you can now put it in.
 Before you put the jumper on the power selector, do the next step of the wiki first.
 
 **NEXT STEP:** [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check)
