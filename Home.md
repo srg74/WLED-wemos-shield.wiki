@@ -19,6 +19,8 @@ _You can also go on without choosing an option but then you only have [bare mini
 
 If you need help with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
 
+ℹ️ This guide was made for WLED-wemos-shield **v1.5** / **v1.51**. If you use another version please keep in mind that there could be some differences.
+
 
 
 ## 🚀 Overview
