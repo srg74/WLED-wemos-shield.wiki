@@ -49,10 +49,10 @@ This instruction will guide you through the steps to be taken. Below some chapte
 0. -> Bare minimum: **Short 5V position**
 1. **3 pin male**
 2.
-3. **4 pin female**
-4. **4 pin female**
+3. **I2C** (4 pin female)
+4. **I2C** (4 pin female)
 5. **2 pin male**
-6. **Header analog**
+6. **SOUND**
 7.
 8. **Power indicator LED**
 
