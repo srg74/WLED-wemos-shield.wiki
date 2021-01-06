@@ -7,6 +7,6 @@ You can find it by looking into the [BOM](https://github.com/srg74/WLED-wemos-sh
 Now go to https://www.digikey.com/ and search for this part number and add it to your cart.
 
 Don't forget to buy a fuse to put into the fuse holder.
-You can find suitable fuses [here](https://www.digikey.com/products/en/circuit-protection/fuses/139?FV=-5|15265).
+You can find suitable fuses [here](https://www.digikey.com/en/products/filter/fuses/139?s=N4IgjCBcoLQCxVAYygMwIYBsDOBTANCAPZQDa4ArAEwBsFIAuoQA4AuUIIAvj0A).
 
 **Hint:** [What fuse should I pick?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#what-fuse-should-i-pick)
