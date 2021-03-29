@@ -40,4 +40,4 @@ Usually you can skip it. Just instead of resistor put wire jumper. But some LED 
 <a href="https://ibb.co/d7fdzhP"><img src="https://i.ibb.co/d7fdzhP/IMG-20201211-201626.jpg" alt="IMG-20201211-201626" border="0"></a>
 
 ## What is the maximum load i can connect to this?
-The maximum load you can connect is **10A**. But if change the relay K1 to [this](https://www.aliexpress.com/item/32842347863.html?spm=a2g0o.detail.1000023.15.21953b72Bjcqy7) relay you can even connect up to 20A. With greater loads traces leading to and from relay contacts have to be soldered with access of solder to make them ticker due to higher current.
+The maximum load you can connect is **10A**. With greater loads traces leading to and from relay contacts have to be soldered with access of solder to make them ticker due to higher current.
