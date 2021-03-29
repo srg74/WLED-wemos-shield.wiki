@@ -8,7 +8,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 
 <a href="https://ibb.co/xFJpM5Q"><img src="https://i.ibb.co/xFJpM5Q/IMG-20201211-182439.jpg" alt="IMG-20201211-182439" border="0"></a>
 
-- Now solder resistor **R3**
+- Now solder resistor **R3** an maybe also _**R2**_ (see [Do I need R2?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r2))
 
 - And now the diodes **D1** and **D2**
 - Make sure you put it the right way (you can orientate on template on the pcb)
@@ -22,7 +22,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 2. **R7**
 3. **R5, R6**
 4. **R5, R6**
-5. **R2**
+5. _**R1**_ (see [Do I need R1?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r1))
 6.
 7.
 8. **R4**
@@ -39,7 +39,7 @@ This instruction will guide you through the steps to be taken. Below some chapte
 - And now the two headers **H1** and **H2** 
 
 **ESP32 mini:**
-- And now the two headers **H1, H2, H3** and **H4** 
+- And now the four headers **H1, H2, H3** and **H4** 
 
 ***
 
