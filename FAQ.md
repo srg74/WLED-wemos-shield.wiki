@@ -1,6 +1,6 @@
 # Frequently asked questions
 
-## Do you sell finished WLED-wemos-shield?
+## Do you sell finished WLED wemos shields?
 Yes, now preassembled shields is available from Tindie store. [Shield with relay](https://www.tindie.com/products/22307/) and [Mini shield](https://www.tindie.com/products/22680/)   . All my intend was to help WLED community with affordable DIY solution. Especially for the beginners. You can order PCB and parts very cheap. Talk to your friends DIYers and assemble few PCBs for yourself and friends - have fun. People doing classes for the assembly and fun. Old people who never hold soldering iron in their hands. Participate https://wled.discourse.group/ and you find people from all around the world who already doing shield or think about it. If nothing above is good for you. You can buy similar board from Quinled.
 
 ## What fuse should I pick?
