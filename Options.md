@@ -1,7 +1,7 @@
 # Optinal components
 You can extend functionality of your shield with the following options:
 
-## 1. Manual power selector with jumper. You can manually switch between 5V or 12V power supply and LEDs.
+## 1. Jumper power selector. You can manually switch between 5V or 12/24V power supply and LEDs.
 - Header: 3 pin male
 - Jumper
 - Capacitors: C4, C5
