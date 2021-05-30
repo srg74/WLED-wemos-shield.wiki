@@ -1,4 +1,4 @@
-To buy your parts you need a electronic component distributor or you can buy from many different sources.
+To buy your parts you need a electronic component distributor or you can buy from many different sources.<br>
 In this guide we will use Digikey.
 
 At first you need the Digikey part number of all parts of your **[options](https://github.com/srg74/WLED-wemos-shield/wiki/Options) AND the [bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum) shield**.
