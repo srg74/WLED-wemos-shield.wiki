@@ -1,62 +1,40 @@
-This instruction will guide you through the steps to be taken. Below some chapters you find some information about the options. It always starts with `Options:`. There you find the components that also needs to be solderd to the PCB for your options. And if you are not sure about the name of a part, just look into the [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf).
+This instruction will guide you through a assembly process.<br>
+All references and part types can be found in [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf) (Bill Off Materials)
 
+# Minimal configuration for usage with 5V power supply and 5V Addressable LEDs:
 
+## 1. Solder jumpers
+- Jumpers have to be soldered first according to chosen configuration.<br>
+| Jumper name | Description |
+| ----------- | ----------- |
+| IO1-IO3 | Let you choose D2 output, GPIO1 or GPIO3 |
+| IO15 | Let you choose if your output 15 is shifted or not |
+| IO15-1 | Must be solderedif  output 15 is shifted |
+| IO14 | Let you choose if your output 14 is shifted or not |
+| IO14-1 | Must be solderedif  output 14 is shifted |
+| J-R2 | If sodered bypass resistor R2 |
+| J-R1 | If resistor R1 must be used |
 
-## 1. level shifter and passive low profile elements
-- At first solder the level shifter (**LV1**)
-- Make sure you solder it the right way (you can orientate on the notch of the level shifter)
+![Jumpers example](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/solder-jumper.jpg)
 
-<a href="https://ibb.co/xFJpM5Q"><img src="https://i.ibb.co/xFJpM5Q/IMG-20201211-182439.jpg" alt="IMG-20201211-182439" border="0"></a>
+## 2. Level shifter and passive low profile elements
+- First solder components with low profile.
+- Level shifter (**LV1**)
+- Check correct orientation (notch of the level shifter must be alined with silk screen on board)
+- Solder resistors **R3**
+- Diodes **D1** and **D2**;
+- Check orientation with markings on PCB.
+- Solder capacitor **C1**;
 
-- Now solder resistor **R3** an maybe also _**R2**_ (see [Do I need R2?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r2))
-
-- And now the diodes **D1** and **D2**
-- Make sure you put it the right way (you can orientate on template on the pcb)
-
-- Solder the capacitor **C1**
-
-<a href="https://ibb.co/xjG5DsM"><img src="https://i.ibb.co/xjG5DsM/IMG-20201211-194514.jpg" alt="IMG-20201211-194514" border="0"></a>
-
-### **Options:**
-1. **C4** and **C5**
-2. **R7**
-3. **R5, R6**
-4. **R5, R6**
-5. _**R1**_ (see [Do I need R1?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#do-i-need-r1))
-6.
-7.
-8. **R4**
-
-## 2. PTC fuse, headers and power led
-
-- First solder the PTC fuse (**F2**)
-
+![Step 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step1.jpg)
+## 3. Headers and PTC fuse
+- Two headers **H1** and **H2**
 - Now solder the fuse holder (**F1**)
-
-***
-
-**Wemos D1 mini:**
-- And now the two headers **H1** and **H2** 
-
-**ESP32 mini:**
-- And now the four headers **H1, H2, H3** and **H4** 
-
+- Next PTC fuse (**F2**)
 ***
 
 <a href="https://ibb.co/XbmPWPt"><img src="https://i.ibb.co/XbmPWPt/IMG-20201211-205841.jpg" alt="IMG-20201211-205841" border="0"></a>
-
-### **Options:**<br>
-0. -> Bare minimum: **Short 5V position**
-1. **3 pin male**
-2.
-3. **I2C** (4 pin female)
-4. **I2C** (4 pin female)
-5. **2 pin male**
-6. **SOUND**
-7.
-8. **Power indicator LED**
-
-## 3. transistor, electrolytic capacitors, buck power converter and sensor
+## 4. transistor, electrolytic capacitors, buck power converter and sensor
 
 - Solder the transistor **Q1** (put it like the template on the pcb)
 

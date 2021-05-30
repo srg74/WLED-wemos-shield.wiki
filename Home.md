@@ -1,27 +1,25 @@
-# 👋 Welcome to the WLED Wemos board shield wiki!
-
+# 👋 Welcome to the WLED Wemos shield wiki!
+[![](https://img.shields.io/github/v/release/srg74/WLED-wemos-shield)](https://img.shields.io/github/v/release/srg74/WLED-wemos-shield)
 ## ➡️ How to start?
 
-1. Choose [options](https://github.com/srg74/WLED-wemos-shield/wiki/Options) that are suitable for you<br><br>
-_You can also go on without choosing an option but then you only have [bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum) functionality<br>**See:** [What can I do with bare minimum?](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ#what-can-i-do-with-bare-minimum)_
+1. Before you start ordering parts and shield PCBs, choose your [build configuration](https://github.com/srg74/WLED-wemos-shield/wiki/Options) that are suitable for your project<br>
+_You can also build a shield with [bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum) functionality_
 
 2. [Order PCB](https://github.com/srg74/WLED-wemos-shield/wiki/PCB-orders)
 
-3. Order all [parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components) you need
+3. Order all [parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components) you will need for your project
 
-3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) all components to the PCB
+3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) your shield with choosen components
 
-4. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check) if everything is working fine
+4. [Pretest](https://github.com/srg74/WLED-wemos-shield/wiki/Check) your shield to assure everything is assembled correctly
 
-6. Flash [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware) for D1 mini or ESP32 mini. Or compile from <a href=https://github.com/srg74/WLED/tree/WLED_wemos_shield>source in PlatformIO</a>
+6. Flash [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware) for ESP8266 or ESP32 boards. Or build your own from <a href=https://github.com/Aircoookie/WLED>source</a> in VSCode with PlatformIO
 
-6. _Optionally:_ Put your stuff in a [enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
+6. _Optionally:_ Print [enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures).
 
-If you need help with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues).
+If you need help with something or have questions feel free to [ask](https://github.com/srg74/WLED-wemos-shield/issues) or [visit WLED Discord](https://discord.gg/KuqP7NE).
 
-ℹ️ This guide was made for WLED-wemos-shield **v1.5** / **v1.51**. If you use another version please keep in mind that there could be some differences.
-
-
+ℹ️ This guide was made for WLED wemos shield **v2.0** / **v2.1**. If you use another version please use Github [history feature](https://github.com/srg74/WLED-wemos-shield/wiki/Check/_history).
 
 ## 🚀 Overview
 
@@ -43,7 +41,7 @@ If you need help with something or have questions feel free to [ask](https://git
 ![Wemos D1 mini clone](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_clone.jpg)
 
 Shield pinout:
-For Wemos D1 mini board:
+For ESP8266 based boards:
 * GPIO0 - D3 - Default button (or CLK for APA102)
 * GPIO2 - D4 - Default LED out (DI for APA102 strip)
 * GPIO14 - D5 - IR receiver or optional button
@@ -57,7 +55,7 @@ For Wemos D1 mini board:
 
 ![ESP32 D1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/ESP32_d1.jpeg)
 
-For ESP32 D1 board:
+For ESP32 based boards:
 * GPIO17 - Default button (or CLK for APA102)
 * GPIO16 - Default LED out (DI for APA102 strip)
 * GPIO18 - IR receiver or optional button
