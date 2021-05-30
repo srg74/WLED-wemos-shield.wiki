@@ -38,4 +38,4 @@ If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/O
 Usually you can skip it. In this case you have to solder jumper J-R2. But some LED strips behave strange without it. Resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.
 
 ## What is the maximum load i can connect to shield terminals?
-The maximum load you can connect is **10A**.
+The maximum load you can connect is **10A** as relay is rated 10A.
