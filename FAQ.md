@@ -35,9 +35,7 @@ Missed features are:
 If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) and you have a problem with operating button. Solder jumper JP3 and add resistor R1. JP3 are the two pads with small gap.
 
 ## Do I need R2?
-Usually you can skip it. Just instead of resistor put wire jumper. But some LED strips behave strange without it. Resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.<br>
-**Wire jumper:**<br>
-<a href="https://ibb.co/d7fdzhP"><img src="https://i.ibb.co/d7fdzhP/IMG-20201211-201626.jpg" alt="IMG-20201211-201626" border="0"></a>
+Usually you can skip it. In this case you have to solder jumper J-R2. But some LED strips behave strange without it. Resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.
 
-## What is the maximum load i can connect to this?
+## What is the maximum load i can connect to shield terminals?
 The maximum load you can connect is **10A**.
