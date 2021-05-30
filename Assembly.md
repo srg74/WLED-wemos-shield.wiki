@@ -4,16 +4,14 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 # Minimal configuration for usage with 5V power supply and 5V Addressable LEDs:
 
 ## 1. Solder jumpers
-- Jumpers have to be soldered first according to chosen configuration.<br>
-| Jumper name | Description |
-| ----------- | ----------- |
-| IO1-IO3 | Let you choose D2 output, GPIO1 or GPIO3 |
-| IO15 | Let you choose if your output 15 is shifted or not |
-| IO15-1 | Must be solderedif  output 15 is shifted |
-| IO14 | Let you choose if your output 14 is shifted or not |
-| IO14-1 | Must be solderedif  output 14 is shifted |
-| J-R2 | If sodered bypass resistor R2 |
-| J-R1 | If resistor R1 must be used |
+- Jumpers have to be soldered first according to chosen configuration.
+- IO1-IO3 - Let you choose D2 output, GPIO1 or GPIO3
+- IO15 - Let you choose if your output 15 is shifted or not
+- IO15-1 - Must be soldered if  output 15 is shifted
+- IO14 - Let you choose if your output 14 is shifted or not
+- IO14-1 - Must be soldered if  output 14 is shifted
+- J-R2 - If soldered bypass resistor R2
+- J-R1 - If resistor R1 must be used
 
 ![Jumpers example](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/solder-jumper.jpg)
 
