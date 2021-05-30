@@ -3,6 +3,8 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 
 # Minimal configuration for usage with 5V power supply and 5V Addressable LEDs:
 
+![Minimum set](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/minimum-set.jpg)
+
 ## 1. Solder jumpers
 - Jumpers have to be soldered first according to chosen configuration.
 - IO1-IO3 - Let you choose D2 output, GPIO1 or GPIO3
