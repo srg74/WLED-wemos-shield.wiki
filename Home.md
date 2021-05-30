@@ -9,7 +9,7 @@ _You can also build a shield with [bare minimum](https://github.com/srg74/WLED-w
 
 3. Order all [parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components) you will need for your project
 
-3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) your shield with choosen components
+3. [Assemble](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly) your shield with chosen components
 
 4. [Pretest](https://github.com/srg74/WLED-wemos-shield/wiki/Check) your shield to assure everything is assembled correctly
 
