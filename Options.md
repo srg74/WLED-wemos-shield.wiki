@@ -15,7 +15,7 @@ You can extend functionality of your shield with the following options:
 - Header: I2C (4 pin female)
 - Resistor: R5, R6
 ## 4. Button
-- Momentary switch: SW1
+- Momentary switch SW1 or 2pin male header BTN for of board installation
 - Resistor: R1 (If required)
 
 ## 5. Add-on modules connector [for sound reactive fork](https://github.com/atuline/WLED) or additional functions
@@ -28,3 +28,7 @@ You can extend functionality of your shield with the following options:
 ## 7. Power led
 - Power indicator LED
 - Resistor: R4
+
+## 8. Auxiliary power for additional devices (multi relay, or sensors)
+- 2pin male header 5V-AUX
+
