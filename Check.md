@@ -26,3 +26,6 @@ If all steps went fine you can place your board on shield.<br>
 
 ***
 
+After you place your board on shield, you can powered up and connect LEDs of your choice.<p>
+
+![Ready board](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/board-powered.jpg.jpg)
