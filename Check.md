@@ -23,3 +23,6 @@ If all steps went fine you can place your board on shield.<br>
 ![Placement1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/placement1.jpg)
 ![Placement2](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/placement2.jpg)
 ![Placement3](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/placement3.jpg)
+
+***
+
