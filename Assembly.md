@@ -22,51 +22,46 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 - Solder resistors **R3**
 - Diodes **D1** and **D2**;
 - Check orientation with markings on PCB.
-- Solder capacitor **C1**;
 
 ![Step 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step1.jpg)
-## 3. Headers and PTC fuse
+
+## 3. Headers
 - Two headers **H1** and **H2**
-- Now solder the fuse holder (**F1**)
-- Next PTC fuse (**F2**)
+- Mosfet Q1 (**Q1**)
+- Capacitor C1 (**C1**)
 ***
+![Step 2](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step2.jpg)
 
-<a href="https://ibb.co/XbmPWPt"><img src="https://i.ibb.co/XbmPWPt/IMG-20201211-205841.jpg" alt="IMG-20201211-205841" border="0"></a>
-## 4. transistor, electrolytic capacitors, buck power converter and sensor
+## 4. Fuse holder, Resettable fuse, Relay
 
-- Solder the transistor **Q1** (put it like the template on the pcb)
+- Resettable fuse **F2**
+- Solder fuse holder **F1**
+- Last relay **K1**
+- Solder wire jumper on place of power selector.
 
-<a href="https://ibb.co/25b5k7k"><img src="https://i.ibb.co/25b5k7k/IMG-20201211-211255.jpg" alt="IMG-20201211-211255" border="0"></a>
-<a href="https://ibb.co/qyBmmWh"><img src="https://i.ibb.co/4mW44YC/IMG-20200628-171315-01-01.jpg" alt="IMG-20200628-171315-01-01" border="0" align="right" width=200></a>
-- And now the capacitors **C6** and **C2** (pay attention at + and -)
+![Step 3](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step3.jpg)
 
-<a href="https://ibb.co/41QjcnM"><img src="https://i.ibb.co/41QjcnM/IMG-20201211-212207.jpg" alt="IMG-20201211-212207" border="0"></a>
+## 5. Terminal connector
+- Terminal connector **X1, X2**
 
-### **Options:**<br>
-1. **PS1** (jumper select)
-2. **U1**
-3. **I2C sensor**
-4. **OLED display**
-5. **SW1**
-7. **IR**
+![Step 4](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step4.jpg)
 
-## 4. relay, terminal blocks
+## 6. Electrolytic capacitors
+- And now the capacitors **C6** and **C2** (pay attention to polarity)
+![Step 5](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step5.jpg)
 
-- Solder relay to PCB (**K1**)
 
-- Finally solder the screw terminal blocks **X1** and **X2**
-
-<a href="https://ibb.co/ncT1Lct"><img src="https://i.ibb.co/ncT1Lct/IMG-20201211-220229.jpg" alt="IMG-20201211-220229" border="0"></a>
-
-## 5. add solder to traces
+## 7. Add solder to traces
 Add good amount of solder to traces shown in red. For more Amps to flow through.
+![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/solder-traces.jpg)
 
-<a href="https://ibb.co/QHKxkLm"><img src="https://i.ibb.co/QHKxkLm/serg.png" alt="serg" border="0"></a>
+## 8. Clean your board with 99% isopropyl alcohol
+![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6.jpg)
+### And check if you don't have a solder bridges between soldering pads
+![Step 7_1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6_1.jpg)
 
 # Fuse and power selector
-
 Now put a fuse into the fuse holder.
-If you have a [add-on board](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Add-ons), you can now put it in.
 Before you put the jumper on the power selector, do the next step of the wiki first.
 
 **NEXT STEP:** [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check)
