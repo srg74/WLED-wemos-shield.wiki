@@ -70,7 +70,7 @@ For ESP32 based boards:
 Highly recommended board due to use of updated ESP32 module and updated design. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br><br>
 ![TwilightLord-ESP32 8MB(16MB)](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/TwilightLord-ESP32.png)
 
-For <a href=https://www.tindie.com/products/twilightlord/twilightlord-esp32-8mb/>TwilightLord-ESP32</a> board:
+For <a href=https://www.tindie.com/products/twilightlord/twilightlord-esp32-16mb/>TwilightLord-ESP32</a> board:
 * GPIO16 - Default button (or CLK for APA102)
 * GPIO17 - Default LED out (DI for APA102 strip)
 * GPIO18 - IR receiver or optional button
