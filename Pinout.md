@@ -1,1 +1,1 @@
-test
+![Wemos WLED shield pinout](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/Wemos_shield_pinout.pdf)
