@@ -1,1 +1,2 @@
-![Universal WLED shield pinout](https://nbviewer.jupyter.org/github/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/Wemos_shield_pinout.pdf)
+# Pinout
+<a href="https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/Wemos_shield_pinout.pdf">![Schematic](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/Wemos_shield_pinout.png)</a>
