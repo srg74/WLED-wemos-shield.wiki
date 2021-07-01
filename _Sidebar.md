@@ -4,8 +4,9 @@
 3. [Order parts](https://github.com/srg74/WLED-wemos-shield/wiki/Order-components)
 4. [Assembly](https://github.com/srg74/WLED-wemos-shield/wiki/Assembly)
 5. [Check](https://github.com/srg74/WLED-wemos-shield/wiki/Check)
-6. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
-7. [Enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
+6. [Pinout](https://github.com/srg74/WLED-wemos-shield/wiki/Pinout)
+7. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
+8. [Enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
 
 **USEFUL:**
 - [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf)
