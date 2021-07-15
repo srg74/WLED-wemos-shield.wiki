@@ -1,6 +1,8 @@
 # Users custom enclosures
 
-[Enclosure by user](https://www.thingiverse.com/thing:4313485) - Custom enclosure by rboers
+[User enclosure](https://www.thingiverse.com/thing:4313485) - Custom enclosure by rboers
+
+[User enclosure](https://www.tinkercad.com/things/8R09EPpbzP9-wemoswled) - Custom enclosure by @blazpncek
 
 [Enclosure v1.0](https://www.thingiverse.com/thing:4600523) - Enclosures for v1.0 board (sound reactive and regular) by srg74
 
