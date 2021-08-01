@@ -55,7 +55,7 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 
 ## 7. Add solder to traces
 Add good amount of solder to traces shown in red. For more Amps to flow through.
-![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/solder-traces.png)
+![Step 6](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6_1.jpg)
 
 ## 8. Clean your board with 99% isopropyl alcohol
 ![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6.jpg)
