@@ -8,10 +8,10 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 ## 1. Solder jumpers
 - Jumpers have to be soldered first according to chosen configuration:
 - IO1-IO3 - Let you choose D2 output, GPIO1 or GPIO3;
-- IO15 - Let you choose if your output 15 is shifted or not (soldered left not shifted);
-- IO15-1 - Must be soldered if  output 15 is shifted;
-- IO14 - Let you choose if your output 14 is shifted or not (soldered right not shifted);
-- IO14-1 - Must be soldered if  output 14 is shifted;
+- IO15 (ESP32 only)- Let you choose if your output 15 is shifted or not (soldered left not shifted);
+- IO15-1 (ESP32 only) - Must be soldered if  output 15 is shifted;
+- IO14 (ESP32 only) - Let you choose if your output 14 is shifted or not (soldered right not shifted);
+- IO14-1 (ESP32 only) - Must be soldered if  output 14 is shifted;
 - J-R2 - If soldered bypassing resistor R2;
 - J-R1 - Soldered if resistor R1 must be used;
 
