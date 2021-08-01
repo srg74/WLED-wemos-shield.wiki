@@ -22,8 +22,7 @@ All references and part types can be found in [BOM](https://github.com/srg74/WLE
 - Level shifter (**LV1**)
 - Check correct orientation (notch of the level shifter must be alined with silk screen on board)
 - Solder resistors **R3**
-- Diodes **D1** and **D2**;
-- Check orientation with markings on PCB.
+- Diodes **D1** and **D2** (Check diodes orientation with markings on PCB).
 
 ![Step 1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step1.jpg)
 
