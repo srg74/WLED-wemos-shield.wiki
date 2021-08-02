@@ -80,5 +80,5 @@ For <a href=https://www.tindie.com/products/twilightlord/twilightlord-esp32-16mb
 * GPIO21 - I2C SDA
 * GPIO36 - Analog input for microphone or another analog device.
 
-Another compatible board is here <a href=https://quinled.info/quinled-esp32/>QuinLED-ESP32</a><br>
+Another compatible board is here <a href=https://quinled.info/quinled-esp32/>QuinLED-ESP32</a> (QuinLED-ESP32 AB and QuinLED-ESP32 AE versions)<br>
 ![QuinLED-ESP32](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/QuinLED-ESP32-AE.png)
