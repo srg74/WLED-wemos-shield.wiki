@@ -59,7 +59,7 @@ Add good amount of solder to traces shown in red. For more Amps to flow through.
 ## 8. Clean your board with 99% isopropyl alcohol
 ![Step 7](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6.jpg)
 ### And check if you don't have a solder bridges between soldering pads
-![Step 7_1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step6_1.jpg)
+![Step 7_1](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/step7_1.jpg)
 
 # Fuse and power selector
 Now put a fuse into the fuse holder.
