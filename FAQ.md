@@ -32,7 +32,7 @@ Missed features are:
 ❌ Additional input for sound reactive fork, or add-on boards<br>
 
 ## Do I need R1?
-If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) and you have a problem with operating button. Solder jumper JP3 and add resistor R1. JP3 are the two pads with small gap.
+If you add the option [Button](https://github.com/srg74/WLED-wemos-shield/wiki/Options#5-button) and you have a problem with operating button. Solder jumper JP3 and add resistor R1. J-R1 are the two pads with small gap.
 
 ## Do I need R2?
 Usually you can skip it. In this case you have to solder jumper J-R2. But some LED strips behave strange without it. Resistor is reducing ringing effect. For old WS2812 (not B) it's recommended to have one.
