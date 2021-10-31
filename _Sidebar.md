@@ -7,6 +7,7 @@
 6. [Pinout](https://github.com/srg74/WLED-wemos-shield/wiki/Pinout)
 7. [Firmware](https://github.com/srg74/WLED-wemos-shield/wiki/Firmware)
 8. [Enclosure](https://github.com/srg74/WLED-wemos-shield/wiki/Enclosures)
+9. [Usermods](https://github.com/srg74/WLED-wemos-shield/wiki/Usermods)
 
 **USEFUL:**
 - [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf)
