@@ -2,13 +2,15 @@
 
 [User enclosure](https://www.thingiverse.com/thing:4313485) - Custom enclosure by rboers
 
-[User enclosure](https://www.tinkercad.com/things/8R09EPpbzP9-wemoswled) - Custom enclosure by @blazpncek
+[User enclosure](https://www.tinkercad.com/things/8R09EPpbzP9-wemoswled) - Custom enclosure by @blazoncek
 
 [Enclosure v1.0](https://www.thingiverse.com/thing:4600523) - Enclosures for v1.0 board (sound reactive and regular) by srg74
 
 [Enclosure v1.5](https://www.thingiverse.com/thing:4686098) - Enclosures for v1.5(1) shield board by srg74
 
 [Enclosure v2.1](https://www.thingiverse.com/thing:4845004) - Enclosure for PCB v2.0 and above without using add-ons.
+
+[Mount v2.1](https://www.thingiverse.com/thing:5146067) - Mount for PCB v2.1 and above by @Lanman1
 
 [GrabCad file v2.1](https://grabcad.com/library/universal-wled-shield-v2-1-1) - STEP file for designing your own enclosure.
 
