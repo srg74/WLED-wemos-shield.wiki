@@ -10,6 +10,6 @@
 9. [Usermods](https://github.com/srg74/WLED-wemos-shield/wiki/Usermods)
 
 **USEFUL:**
-- [BOM](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/BOM.pdf)
+- [BOM](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/BOM)
 - [FAQ](https://github.com/srg74/WLED-wemos-shield/wiki/FAQ)
 - [Bare minimum](https://github.com/srg74/WLED-wemos-shield/wiki/Bare-minimum)
