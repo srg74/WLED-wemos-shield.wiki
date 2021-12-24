@@ -8,3 +8,4 @@
 ### _Please use VSCode + PlatformIO IDE instead of Arduino IDE._
 
 ### Flashing firmware using Esptool.
+-   [ESPtool](https://github.com/espressif/esptool)
