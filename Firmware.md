@@ -6,3 +6,5 @@
    You can always copy <a href=https://github.com/srg74/WLED/tree/WLED_wemos_shield>WLED_wemos_shield branch</a> and build your own .bin file. Weekly build check.
    
 ### _Please use VSCode + PlatformIO IDE instead of Arduino IDE._
+
+### Flashing firmware using Esptool.
