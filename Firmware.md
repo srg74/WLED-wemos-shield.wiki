@@ -1,6 +1,6 @@
 # Firmware compiled from source for Wemos D1 mini (ESP8266) board and ESP32 Wemos D1 board
 
-[![Firmware versions](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield)](https://travis-ci.com/srg74/WLED.svg?branch=WLED_wemos_shield)
+[![Firmware versions](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield)](https://api.travis-ci.com/srg74/WLED.svg?branch=WLED_wemos_shield)
 
 I appreciate your support for my project! [![donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/donate/?hosted_button_id=VU7L89Z2RR7S4)
 
