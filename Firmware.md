@@ -1,8 +1,8 @@
 # Firmware compiled from source for Wemos D1 mini (ESP8266) board and ESP32 Wemos D1 board
 
-- [Firmware versions](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield)
+- [Official firmware versions](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield)
 
-- [Beta testing firmware](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental)
+- [@Blazoncek experimental firmware](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/experimental)
 
 You can always [copy](https://github.com/srg74/WLED/tree/WLED_wemos_shield) WLED_wemos_shield branch and build your own .bin file.
 
@@ -12,4 +12,4 @@ You can always [copy](https://github.com/srg74/WLED/tree/WLED_wemos_shield) WLED
 
 - Download Espressif [ESPtool](https://github.com/espressif/esptool)
 - Download [bootloader](https://github.com/espressif/arduino-esp32/tree/master/tools/sdk/esp32/bin), we using bootloader_dio_40m.bin
-
+- Download [partitions file]
