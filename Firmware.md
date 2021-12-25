@@ -10,9 +10,17 @@ You can always [copy](https://github.com/srg74/WLED/tree/WLED_wemos_shield) WLED
 
 ## Flashing firmware to ESP32 boards using Esptool
 
-- Download Espressif [ESPtool](https://github.com/espressif/esptool)
-- Download [bootloader](https://github.com/espressif/arduino-esp32/tree/master/tools/sdk/esp32/bin), we using bootloader_dio_40m.bin
+- Download Espressif [ESPtool](https://github.com/espressif/esptool) and install it
+- Download [bootloader](https://github.com/espressif/arduino-esp32/tree/master/tools/sdk/esp32/bin), we using _bootloader_dio_40m.bin_
 - Download [partitions file](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/Partitions) regarding your board
+- Download [firmware file](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield) regarding your project
+- Create folder _Flash_ and copy all files downloaded to folder
 - First erase flash memory
 
-```./esptool.py --port /dev/YOUR_SERAIL_PORT erase_flash```
+```./esptool.py --port /dev/YOUR_SERIAL_PORT erase_flash```
+
+- Now we can flash all files to flash memory
+
+```./esptool.py --port /dev/YOUR_SERIAL_PORT  -b 460800 --before default_reset --after hard_reset --chip esp32 write_flash --flash_mode dio --flash_size detect 0x00001000 bootloader_dio_40m.bin 0x00008000 partition_4mb.bin 0x00010000 esp32_no_mods.bin```
+
+- Wait few moments and done!
