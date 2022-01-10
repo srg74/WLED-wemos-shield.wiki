@@ -32,5 +32,7 @@ You can extend functionality of your shield with the following options:
 ## 8. Auxiliary power for additional devices (multi relay, or sensors)
 - 2pin male header 5V-AUX
 
+## 9. Circuit for PWM fan R8, R10 and C3
+
 ⚠️ **IMPORTANT:** If you connect Additional devices to shield, 5V buck converter PS1 must be replaced with more powerful. VXO7805-1000 (Digikey p/n: 102-4258-ND) ⚠️
 
