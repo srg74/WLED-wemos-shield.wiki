@@ -1,5 +1,7 @@
 # Users custom enclosures
 
+[User enclosure](https://www.printables.com/model/176679-wemos-d1-wled-shield) - Custom enclosure by Nam N
+
 [User enclosure](https://www.thingiverse.com/thing:4313485) - Custom enclosure by rboers
 
 [User enclosure](https://www.tinkercad.com/things/8R09EPpbzP9-wemoswled) - Custom enclosure by @blazoncek
