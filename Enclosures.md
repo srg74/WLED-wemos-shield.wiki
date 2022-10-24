@@ -14,6 +14,8 @@
 
 [Mount v2.1](https://www.thingiverse.com/thing:5146067) - Mount for PCB v2.1 and above by @Lanman1
 
+[Lamp stand](https://www.printables.com/model/301348-rotatable-led-bar-lamp) - Floor lamp with rotating lights for PCB v3.0 by @Carlo Pittini#9242
+
 [GrabCad file v2.1](https://grabcad.com/library/universal-wled-shield-v2-1-1) - STEP file for designing your own enclosure.
 
 [GrabCad file v3.0](https://grabcad.com/library/universal-wled-shield-v3-0-1) - STEP file for designing your own enclosure.
