@@ -20,4 +20,4 @@
 
 [GrabCad file v3.0](https://grabcad.com/library/universal-wled-shield-v3-0-1) - STEP file for designing your own enclosure.
 
-[Enclosure v3](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/universal_shield/enclosure/%40RainerUnfug) - Enclosures for v3 shield board by @RainerUnflug
+[Enclosure v3](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/universal_shield/enclosure/%40RainerUnflug) - Enclosures for v3 shield board by @RainerUnflug
