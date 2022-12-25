@@ -38,7 +38,8 @@ If you need help with something or have questions feel free to [ask](https://git
 ***
 **ESP32 WROOM 16mb D1 mini style**
 
-Highly recommended board due to use of updated ESP32 module and updated design, memory size is 4X comparing to most common boards. Most suitable for audio reactive project. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br><br>
+Highly recommended board due to use of updated ESP32 module and updated design, memory size is 4X comparing to most common boards. Most suitable for audio reactive project. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br>
+[More information about this board](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/ESP32_mini)<br><br>
 ![ESP32 WROOM 16mb D1 mini style](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/ESP32_mini_board1.png)
 
 For <a href=https://www.tindie.com/products/28858/>ESP32 WROOM 16mb D1 mini style</a> board:
