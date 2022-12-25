@@ -36,6 +36,22 @@ If you need help with something or have questions feel free to [ask](https://git
 6. User can choose between precompiled binary and compile his own.
 
 ***
+**ESP32 WROOM 16mb D1 mini style**
+
+Highly recommended board due to use of updated ESP32 module and updated design, memory size is 4X comparing to most common boards. Most suitable for audio reactive project. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br><br>
+![ESP32 WROOM 16mb D1 mini style](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/ESP32_mini_board1.png)
+
+For <a href=https://www.tindie.com/products/28858/>ESP32 WROOM 16mb D1 mini style</a> board:
+* GPIO16 - Default button (or CLK for APA102)
+* GPIO17 - Default LED out (DI for APA102 strip)
+* GPIO18 - IR receiver or optional button
+* GPIO19 - Relay
+* GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
+* GPIO22 - I2C SCL
+* GPIO21 - I2C SDA
+* GPIO36 - Analog input for microphone or another analog device.
+
+***
 
 ![Wemos D1 mini original](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_orig.jpg)
 ![Wemos D1 mini clone](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/Wemos_clone.jpg)
@@ -58,21 +74,6 @@ For ESP8266 based boards:
 For ESP32 based boards:
 * GPIO17 - Default button (or CLK for APA102)
 * GPIO16 - Default LED out (DI for APA102 strip)
-* GPIO18 - IR receiver or optional button
-* GPIO19 - Relay
-* GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
-* GPIO22 - I2C SCL
-* GPIO21 - I2C SDA
-* GPIO36 - Analog input for microphone or another analog device.
-
-***
-
-Highly recommended board due to use of updated ESP32 module and updated design. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br><br>
-![ESP32 WROOM 16mb D1 mini style](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/ESP32_mini_board1.png)
-
-For <a href=https://www.tindie.com/products/28858/>TwilightLord-ESP32</a> board:
-* GPIO16 - Default button (or CLK for APA102)
-* GPIO17 - Default LED out (DI for APA102 strip)
 * GPIO18 - IR receiver or optional button
 * GPIO19 - Relay
 * GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
