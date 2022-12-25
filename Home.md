@@ -68,7 +68,7 @@ For ESP32 based boards:
 ***
 
 Highly recommended board due to use of updated ESP32 module and updated design. Tested and appearing board is more snappy than rest of the ESP32 boards on market.<br><br>
-![ESP32 WROOM 16mb D1 mini style](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/TwilightLord-ESP32.png)
+![ESP32 WROOM 16mb D1 mini style](https://github.com/srg74/WLED-wemos-shield/blob/master/resources/Images/wiki/ESP32_mini_board1.png)
 
 For <a href=https://www.tindie.com/products/28858/>TwilightLord-ESP32</a> board:
 * GPIO16 - Default button (or CLK for APA102)
