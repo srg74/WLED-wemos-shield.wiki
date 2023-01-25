@@ -51,8 +51,8 @@ Highly recommended board due to use of updated ESP32 module and updated design, 
 
 For ESP32 WROOM 16mb D1 mini style board:
 
-* GPIO16 - Default button (or CLK for APA102)
-* GPIO17 - Default LED out (DI for APA102 strip)
+* GPIO17 - Default button (or CLK for APA102)
+* GPIO16 - Default LED out (DI for APA102 strip)
 * GPIO18 - IR receiver or optional button
 * GPIO19 - Relay
 * GPIO23 - Dallas temperature sensor (optional - used to report over MQTT temperature on board)
