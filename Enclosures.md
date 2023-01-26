@@ -22,4 +22,4 @@
 
 [Enclosure v3](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/universal_shield/enclosure/%40RainerUnfug) - Enclosures for v3 shield by @RainerUnfug
 
-[Enclosure v3](https://www.printables.com/model/380943-wled-wemos-shield-case-pcb-v3) - Enclosures for v3 shield board by @Cadriel
+[Enclosure v3](https://www.printables.com/model/380943-wled-wemos-shield-case-pcb-v3) - Enclosures for v3 shield by @Cadriel
