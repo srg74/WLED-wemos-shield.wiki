@@ -13,7 +13,7 @@ You can always [copy](https://github.com/srg74/WLED/tree/WLED_wemos_shield) WLED
 - Download Espressif [ESPtool](https://github.com/espressif/esptool) and install it
 - Download [bootloader](https://github.com/espressif/arduino-esp32/tree/2.0.5/tools/sdk/esp32/bin), we using _bootloader_dio_40m.bin_
 - Download [partitions file](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/Partitions) regarding your board
-- Download [firmware file](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/WLED_wemos_shield) regarding your project
+- Download [firmware file](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/Firmware/%40Aircoookie/Latest) regarding your project
 - Create folder _Flash_ and copy all files downloaded to folder
 - First erase flash memory
 
