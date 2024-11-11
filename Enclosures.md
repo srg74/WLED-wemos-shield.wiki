@@ -6,9 +6,9 @@
 
 [User enclosure](https://www.tinkercad.com/things/8R09EPpbzP9-wemoswled) - Custom enclosure by @blazoncek
 
-[Enclosure v1.0](https://www.thingiverse.com/thing:4600523) - Enclosures for v1.0 board (sound reactive and regular) by srg74
+[Enclosure v1.0](https://www.thingiverse.com/thing:4600523) - Enclosure for v1.0 board (sound reactive and regular) by srg74
 
-[Enclosure v1.5](https://www.thingiverse.com/thing:4686098) - Enclosures for v1.5(1) shield board by srg74
+[Enclosure v1.5](https://www.thingiverse.com/thing:4686098) - Enclosure for v1.5(1) shield board by srg74
 
 [Enclosure v2.1](https://www.thingiverse.com/thing:4845004) - Enclosure for PCB v2.0 and above without using add-ons.
 
@@ -20,6 +20,8 @@
 
 [GrabCad file v3.0](https://grabcad.com/library/universal-wled-shield-v3-0-1) - STEP file for designing your own enclosure.
 
-[Enclosure v3](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/universal_shield/enclosure/%40RainerUnfug) - Enclosures for v3 shield by @RainerUnfug
+[Enclosure v3](https://github.com/srg74/WLED-wemos-shield/tree/master/resources/universal_shield/enclosure/%40RainerUnfug) - Enclosure for v3 shield by @RainerUnfug
 
-[Enclosure v3](https://www.printables.com/model/380943-wled-wemos-shield-case-pcb-v3) - Enclosures for v3 DIY shield by @Cadriel
+[Enclosure v3](https://www.printables.com/model/380943-wled-wemos-shield-case-pcb-v3) - Enclosure for v3 DIY shield by @Cadriel
+
+[Enclosure for universal shield v3](https://drive.google.com/drive/folders/14y_0w8RByQVyLu2usJAflsd0nNoJVvN0) - Enclosure for v3 DIY shield by @heidepiek
