@@ -24,4 +24,4 @@
 
 [Enclosure v3](https://www.printables.com/model/380943-wled-wemos-shield-case-pcb-v3) - Enclosure for v3 DIY shield by @Cadriel
 
-[Enclosure for universal shield v3](https://drive.google.com/drive/folders/14y_0w8RByQVyLu2usJAflsd0nNoJVvN0) - Enclosure for v3 DIY shield by @heidepiek
+[Enclosure for universal shield v3](https://www.thingiverse.com/thing:6905459) - Enclosure for v3 DIY shield by @heidepiek
